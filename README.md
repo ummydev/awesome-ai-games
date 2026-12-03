@@ -20,6 +20,10 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 
 | Game | What it is | Maker | Model | Play |
 |---|---|---|---|---|
+| Warship Workshop | Build modular 3D spaceships from 289 parts and 30 hulls and climb a ranked 1,000-place space auto-battler ladder (Three.js WebGL2, Web + Android). | [Ant Games](https://antgames.ai/) | Claude Opus 5.5, Claude Code | [Play](https://antgames.ai/play/warship-workshop/) |
+| Bridge Stress Test | 3D structural railway bridge physics and train load-test puzzle game with 55 levels and a built-in level editor. | [Ant Games](https://antgames.ai/) | Claude Opus 5.5, Claude Code | [Play](https://antgames.ai/play/bridge-stress-test/) |
+| Scarecrow Smasher | 3D arena melee brawler and survivors-like horde action game in WebGL2. | [Ant Games](https://antgames.ai/) | Claude Opus 5.5, Claude Code | [Play](https://antgames.ai/play/scarecrow-smasher/) |
+| Star Against the Dark | 3D space survivor roguelite auto-shooter playable instantly in the browser. | [Ant Games](https://antgames.ai/) | Claude Opus 5.5, Claude Code | [Play](https://antgames.ai/play/star-against-the-dark/) |
 | [Little City](https://vibegamer.io/game/little-city?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Stack four blocks by the sea to light up your island | [Derek Yao](https://x.com/sprezzyyy) | Claude Fable 5.2 | [Play](https://littlecity.io/) |
 | [Brushwild](https://vibegamer.io/game/brushwild?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Step out of Hearthmere into a world drawn in coloured pencil | [Kevin Ngo](https://x.com/kevin_t_ngo) | Claude Fable 5.2 | [Play](https://kevintngo.github.io/procedural-rpg/) |
 | [NORAE SPY (노래 스파이)](https://vibegamer.io/game/norae-spy?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Climb Norae Tower from its underground garage to the rooftop helicopter. | Jeongyeon Entertainment Co., Ltd. (주식회사 정연엔터테인먼트) | Claude | [Play](https://claude.ai/artifact/MpNqnrBz9eBHo6dkcje4EA) |
