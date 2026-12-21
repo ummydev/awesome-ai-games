@@ -238,6 +238,7 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 
 | Game | What it is | Maker | Model | Play |
 |---|---|---|---|---|
+| [Play Headcount](https://playheadcount.com/) | Daily 5-room visual crowd-estimation puzzle with animated scenes and unlimited practice rounds. | [River](https://github.com/15564412316-blip) | Gemini | [Play](https://playheadcount.com/) |
 | [Torchlight Depths](https://vibegamer.io/game/torchlight-depths?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Follow the torchlight into the Damp Catacombs | [Kevin Ngo](https://x.com/kevin_t_ngo) | Gemini 4 Neon | [Play](https://kevintngo.github.io/dungeon-game/) |
 | [Lanternward](https://vibegamer.io/game/three-genre-carbon?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Build a settlement and defend it against waves of enemies in Adam Holter’s browser game challenge. | Adam Holter | Gemini 4 Carbon | [Play](https://adam.holter.com/tests/runs/2026-11-10-gemini-4-carbon-high-0a042104-3341-4756-993d-85e0a2174ad8/three-genre-browser-game/index.html) |
 | [EMBERHOLD — Hearth, Tower & Blade](https://vibegamer.io/game/three-genre-hydrogen?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Build a settlement and defend it against waves of enemies in Adam Holter’s browser game challenge. | Adam Holter | Gemini 4 Hydrogen | [Play](https://adam.holter.com/tests/runs/2026-11-12-gemini-4-hydrogen-xhigh-87daf097-f7f0-482b-bc1c-92dc27b527a8/three-genre-browser-game/index.html) |
