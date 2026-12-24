@@ -20,6 +20,7 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 
 | Game | What it is | Maker | Model | Play |
 |---|---|---|---|---|
+| [Special Striker](https://games.poisongames.workers.dev/en/games/special-striker/) | First-person shooter with 30 solo missions on enemy-held islands, plus online 3v3 matches and co-op missions by invite link. | [Poison Game](https://github.com/poisongame0719) | Claude Opus 5.6 | [Play](https://games.poisongames.workers.dev/en/games/special-striker/) |
 | [Little City](https://vibegamer.io/game/little-city?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Stack four blocks by the sea to light up your island | [Derek Yao](https://x.com/sprezzyyy) | Claude Fable 5.2 | [Play](https://littlecity.io/) |
 | [Brushwild](https://vibegamer.io/game/brushwild?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Step out of Hearthmere into a world drawn in coloured pencil | [Kevin Ngo](https://x.com/kevin_t_ngo) | Claude Fable 5.2 | [Play](https://kevintngo.github.io/procedural-rpg/) |
 | [NORAE SPY (노래 스파이)](https://vibegamer.io/game/norae-spy?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Climb Norae Tower from its underground garage to the rooftop helicopter. | Jeongyeon Entertainment Co., Ltd. (주식회사 정연엔터테인먼트) | Claude | [Play](https://claude.ai/artifact/MpNqnrBz9eBHo6dkcje4EA) |
