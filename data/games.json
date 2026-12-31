@@ -1,5 +1,24 @@
 [
  {
+  "slug": "splitpush-io",
+  "name": "Splitpush.io",
+  "headline": "A free 2v2 browser MOBA. Turn one shot into five or trade a swarm for a row of turrets as you push two lanes.",
+  "url": "https://splitpush.io/",
+  "maker_name": "Splitpush.io",
+  "maker_handle": "splitpushio",
+  "made_with": [
+   "Codex"
+  ],
+  "tags": [
+   "Strategy",
+   "Multiplayer",
+   "Action"
+  ],
+  "score": null,
+  "released": "2026-12-05T17:36:02.102+00:00",
+  "vibegamer_url": "https://vibegamer.io/game/splitpush-io"
+ },
+ {
   "slug": "little-city",
   "name": "Little City",
   "headline": "Stack four blocks by the sea to light up your island",
