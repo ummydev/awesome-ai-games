@@ -214,7 +214,7 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 | [Danfo Run](https://vibegamer.io/game/danfo-run?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Drive a yellow danfo through Lagos traffic, load passengers and top the live leaderboard. The browser game that went viral in Nigeria as Lag | [Eureka](https://x.com/eureka_seamless) | Claude, GPT | [Play](https://danforun.com) |
 | [LANDFALL](https://vibegamer.io/game/landfall?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | A real 3D first-person battle royale in your browser: 48 players drop onto Kray Island at dusk, loot buildings and outlast the shrinking zon | [iMninja](https://x.com/iMninja) | Claude Fable 5 | [Play](https://www.aigameshare.com/games/landfall) |
 | [Ink Warden](https://vibegamer.io/game/ink-warden?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Draw living-ink brush strokes on a rice-paper scroll to cast circle, zigzag, wave and spiral glyph spells against paper demons and bosses. | [nilni](https://x.com/nilni) | Claude Fable 5 | [Play](https://www.aigameshare.com/games/ink-warden) |
-| [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) | Old keypad-phone RPGs and action games, ported to the browser | [xianliflc](https://github.com/xianliflc) | Claude, Grok | [Play](https://xianliflc.github.io/java_port_games/index.en.html) |
+| [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) | Old keypad-phone RPGs and action games, remastered in HD and ported to the browser | [xianliflc](https://github.com/xianliflc) | Claude, Grok | [Play](https://xianliflc.github.io/java_port_games/index.en.html) |
 
 ## GPT and Codex (OpenAI)
 
