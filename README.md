@@ -1,8 +1,8 @@
 # Awesome AI Games [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**Vibe-coded browser games made with AI: Claude, GPT, Gemini and more.** 382 games you can play right now, each with the maker, the model they used and a play link. Every game also has a page with a trailer and screenshots on [vibegamer.io](https://vibegamer.io/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games).
+**Vibe-coded browser games made with AI: Claude, GPT, Gemini and more.** 383 games you can play right now, each with the maker, the model they used and a play link. Every game also has a page with a trailer and screenshots on [vibegamer.io](https://vibegamer.io/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games).
 
-![Games](https://img.shields.io/badge/games-382-6b4eff) ![Updated](https://img.shields.io/badge/updated-2026--11--25-2ea44f) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Games](https://img.shields.io/badge/games-383-6b4eff) ![Updated](https://img.shields.io/badge/updated-2026--11--25-2ea44f) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 [![A wall of AI-made browser games](assets/mosaic.jpg)](https://vibegamer.io/?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games)
 
@@ -12,7 +12,7 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 
 ## Contents
 
-- By model: [Claude (Anthropic)](#claude-anthropic) (194) · [GPT and Codex (OpenAI)](#gpt-and-codex-openai) (14) · [Gemini (Google)](#gemini-google) (22) · [Grok (xAI)](#grok-xai) (1) · [Other models](#other-models) (24) · [Game-making platforms](#game-making-platforms) (9) · [Model not stated](#model-not-stated) (118)
+- By model: [Claude (Anthropic)](#claude-anthropic) (194) · [GPT and Codex (OpenAI)](#gpt-and-codex-openai) (15) · [Gemini (Google)](#gemini-google) (22) · [Grok (xAI)](#grok-xai) (1) · [Other models](#other-models) (24) · [Game-making platforms](#game-making-platforms) (9) · [Model not stated](#model-not-stated) (118)
 - [By genre](#by-genre): Open world · Racing · Driving · Shooter · FPS · Multiplayer · Puzzle · Adventure · RPG · Flight · Cosy · Strategy · Sports · Platformer · Horror · Simulation · Exploration · 2D
 - [Contributing](#contributing) · [License](#license)
 
@@ -219,6 +219,7 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 
 | Game | What it is | Maker | Model | Play |
 |---|---|---|---|---|
+| Angry Beards | Knock out tower supports and split a slingshot shot in midair to break every crystal in three shots. | Prezo | Codex | [Play](https://prezo.com/play/siege?utm_source=github) |
 | [Galewatch Atlantico](https://vibegamer.io/game/galewatch-atlantico?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Explore a massive cargo container ship tossed by towering 3D storm waves and a sea-serpent leviathan, built with GPT-6.2 Astra, Blender and  | [Token Gremlin](https://x.com/TokenGremlin) | GPT-6.2 Astra | [Play](https://galewatch-atlantico.tokengremlin.chatgpt.site) |
 | [Outpost Racer](https://vibegamer.io/game/outpost-racer?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | PS1-style retro 3D browser circuit racer with seven tracks and custom map support. | [shash7](https://x.com/shash7) | ChatGPT | [Play](https://outpostracer.com/) |
 | [Neon Canyon Run (GPT-6.2 Astra)](https://vibegamer.io/game/neon-canyon-run-gpt-6-2-astra?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | A synthwave hover-bike runner toward a neon sunset, made by GPT-6.2 Astra from one prompt with no follow-ups: our side-by-side model test. | [VibeGamer](https://x.com/vibegamer) | GPT-6.2 Astra, Codex | [Play](https://cdn.vibegamer.io/play/neon-canyon-run/gpt-6-2-astra/index.html) |
